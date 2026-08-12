@@ -1,0 +1,6 @@
+title: Meshstrava
+description: Offline GPS recording and navigation for Meshtastic radios
+theme: minima
+header_pages:
+  - support.md
+  - privacy.md
