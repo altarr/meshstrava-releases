@@ -1,6 +1,6 @@
-# Meshstrava
+# MeshFind
 
-Meshstrava turns GPS positions from Meshtastic radios into recorded activities, offline waypoints, and private friend-location maps.
+MeshFind turns GPS positions from Meshtastic radios into recorded activities, offline waypoints, and private friend-location maps.
 
 - [Support](https://altarr.github.io/meshstrava-releases/support)
 - [Privacy Policy](https://altarr.github.io/meshstrava-releases/privacy)
